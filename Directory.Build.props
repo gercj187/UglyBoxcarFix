@@ -1,0 +1,32 @@
+<Project>
+	<!--
+		Spielpfad automatisch finden (Derail Valley liegt mal auf C:, mal auf S:).
+		Reihenfolge:
+		  1. -p:DvManaged=... auf der Kommandozeile oder Umgebungsvariable DV_MANAGED
+		  2. Steam-Installationseintrag von Derail Valley (App 588030) in der Registry
+		  3. bekannte Steam-Bibliotheken
+	-->
+	<PropertyGroup>
+		<DvManaged Condition="'$(DvManaged)' == '' And '$(DV_MANAGED)' != ''">$(DV_MANAGED)</DvManaged>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(DvManaged)' == '' And '$(OS)' == 'Windows_NT'">
+		<DvSteamInstall>$([MSBuild]::GetRegistryValueFromView('HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 588030', 'InstallLocation', null, RegistryView.Registry64, RegistryView.Registry32))</DvSteamInstall>
+		<DvManaged Condition="'$(DvSteamInstall)' != '' And Exists('$(DvSteamInstall)\DerailValley_Data\Managed\Assembly-CSharp.dll')">$(DvSteamInstall)\DerailValley_Data\Managed</DvManaged>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(DvManaged)' == ''">
+		<DvManaged Condition="'$(DvManaged)' == '' And Exists('C:\GAMES\Steam\steamapps\common\Derail Valley\DerailValley_Data\Managed\Assembly-CSharp.dll')">C:\GAMES\Steam\steamapps\common\Derail Valley\DerailValley_Data\Managed</DvManaged>
+		<DvManaged Condition="'$(DvManaged)' == '' And Exists('S:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data\Managed\Assembly-CSharp.dll')">S:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data\Managed</DvManaged>
+		<DvManaged Condition="'$(DvManaged)' == '' And Exists('C:\Program Files (x86)\Steam\steamapps\common\Derail Valley\DerailValley_Data\Managed\Assembly-CSharp.dll')">C:\Program Files (x86)\Steam\steamapps\common\Derail Valley\DerailValley_Data\Managed</DvManaged>
+		<DvManaged Condition="'$(DvManaged)' == '' And Exists('C:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data\Managed\Assembly-CSharp.dll')">C:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data\Managed</DvManaged>
+		<DvManaged Condition="'$(DvManaged)' == '' And Exists('D:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data\Managed\Assembly-CSharp.dll')">D:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data\Managed</DvManaged>
+		<DvManaged Condition="'$(DvManaged)' == '' And Exists('E:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data\Managed\Assembly-CSharp.dll')">E:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data\Managed</DvManaged>
+	</PropertyGroup>
+
+	<Target Name="DvCheckGamePath" BeforeTargets="ResolveAssemblyReferences">
+		<Error Condition="'$(DvManaged)' == '' Or !Exists('$(DvManaged)\Assembly-CSharp.dll')"
+			Text="Derail Valley nicht gefunden. Pfad angeben: dotnet build -p:DvManaged=&quot;X:\...\Derail Valley\DerailValley_Data\Managed&quot; (oder Umgebungsvariable DV_MANAGED setzen)." />
+		<Message Importance="high" Text="Derail Valley: $(DvManaged)" />
+	</Target>
+</Project>

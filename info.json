@@ -1,0 +1,12 @@
+{
+	"Id": "UglyBoxcarFix",
+	"Version": "1.00.00",
+	"DisplayName": "UglyBoxcarFix",
+	"Author": "CJ187",
+	"AssemblyName": "UglyBoxcarFix.dll",
+	"EntryMethod": "UglyBoxcarFix.Main.Load",
+	"ManagerVersion": "0.27.2",
+	"LoadAfter": [ "Multiplayer", "DVCarChanger", "EuroBogies" ],
+	"HomePage": "https://www.nexusmods.com/games/derailvalley/mods/1941",
+	"Repository": "https://github.com/gercj187/UglyBoxcarFix/blob/main/repository.json"
+}
