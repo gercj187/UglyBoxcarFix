@@ -1,0 +1,8 @@
+{
+	"gui.debug": "Hibakeresés",
+	"gui.debuglog": "Hibakeresési naplók",
+	"gui.logfile": "Saját naplófájl",
+	"tip.debug": "<b>Hibakeresés</b>\n• Megjeleníti a mod hibakeresési beállításait.",
+	"tip.debuglog": "<b>Hibakeresési naplók</b>\n• Be: részletes üzenetek, pl. mely kocsimodelleknél és mennyivel kerültek áthelyezésre a forgóvázak.\n• Ki: csak fontos üzenetek, figyelmeztetések és hibák.\n• Üzenetek csak eseményekkor keletkeznek, soha nem minden képkockában.",
+	"tip.logfile": "<b>Saját naplófájl</b>\n• Be: a mod minden üzenete ide is bekerül:\n{0}\n• A játék indításakor az előző fájl {1} névre változik, így két játékmenetet összehasonlíthatsz.\n• Minden üzenet továbbra is megjelenik a Player.log fájlban is."
+}

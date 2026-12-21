@@ -1,0 +1,8 @@
+{
+	"gui.debug": "Hata ayıklama",
+	"gui.debuglog": "Hata ayıklama günlükleri",
+	"gui.logfile": "Ayrı günlük dosyası",
+	"tip.debug": "<b>Hata ayıklama</b>\n• Bu modun hata ayıklama seçeneklerini gösterir.",
+	"tip.debuglog": "<b>Hata ayıklama günlükleri</b>\n• Açık: ayrıntılı mesajlar, ör. hangi vagon modellerinde bojilerin ne kadar kaydırıldığı.\n• Kapalı: yalnızca önemli mesajlar, uyarılar ve hatalar.\n• Mesajlar yalnızca olaylarda yazılır, asla her karede değil.",
+	"tip.logfile": "<b>Ayrı günlük dosyası</b>\n• Açık: bu modun tüm mesajları ayrıca şuraya yazılır:\n{0}\n• Oyun başlarken önceki dosyanın adı {1} olarak değiştirilir, böylece iki oturumu karşılaştırabilirsin.\n• Tüm mesajlar Player.log dosyasında da yer almaya devam eder."
+}

@@ -1,0 +1,8 @@
+{
+	"gui.debug": "Vianetsintä",
+	"gui.debuglog": "Vianetsintälokit",
+	"gui.logfile": "Oma lokitiedosto",
+	"tip.debug": "<b>Vianetsintä</b>\n• Näyttää tämän modin vianetsintäasetukset.",
+	"tip.debuglog": "<b>Vianetsintälokit</b>\n• Päällä: yksityiskohtaiset viestit, esim. minkä vaunumallien telit siirrettiin ja kuinka paljon.\n• Pois: vain tärkeät viestit, varoitukset ja virheet.\n• Viestejä kirjoitetaan vain tapahtumien yhteydessä, ei koskaan joka ruudulla.",
+	"tip.logfile": "<b>Oma lokitiedosto</b>\n• Päällä: kaikki tämän modin viestit kirjoitetaan myös tiedostoon:\n{0}\n• Pelin käynnistyessä edellinen tiedosto nimetään uudelleen nimelle {1}, jotta voit verrata kahta pelikertaa.\n• Kaikki viestit ovat edelleen myös Player.log-tiedostossa."
+}

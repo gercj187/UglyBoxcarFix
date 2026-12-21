@@ -1,0 +1,8 @@
+{
+	"gui.debug": "Debug",
+	"gui.debuglog": "Log di debug",
+	"gui.logfile": "File di log dedicato",
+	"tip.debug": "<b>Debug</b>\n• Mostra le opzioni di debug di questa mod.",
+	"tip.debuglog": "<b>Log di debug</b>\n• Attivo: messaggi dettagliati, ad es. su quali modelli di carri i carrelli sono stati spostati e di quanto.\n• Disattivo: solo messaggi importanti, avvisi ed errori.\n• I messaggi vengono scritti solo in caso di eventi, mai a ogni fotogramma.",
+	"tip.logfile": "<b>File di log dedicato</b>\n• Attivo: tutti i messaggi di questa mod vengono scritti anche in:\n{0}\n• All'avvio del gioco il file precedente viene rinominato in {1}, così puoi confrontare due sessioni.\n• Tutti i messaggi restano anche in Player.log."
+}

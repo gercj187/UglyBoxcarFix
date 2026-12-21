@@ -1,0 +1,8 @@
+{
+	"gui.debug": "Debugowanie",
+	"gui.debuglog": "Logi debugowania",
+	"gui.logfile": "Własny plik logu",
+	"tip.debug": "<b>Debugowanie</b>\n• Pokazuje opcje debugowania tego moda.",
+	"tip.debuglog": "<b>Logi debugowania</b>\n• Wł.: szczegółowe komunikaty, np. w których modelach wagonów przesunięto wózki i o ile.\n• Wył.: tylko ważne komunikaty, ostrzeżenia i błędy.\n• Komunikaty są zapisywane tylko przy zdarzeniach, nigdy w każdej klatce.",
+	"tip.logfile": "<b>Własny plik logu</b>\n• Wł.: wszystkie komunikaty tego moda są dodatkowo zapisywane w:\n{0}\n• Przy starcie gry poprzedni plik zostaje przemianowany na {1}, aby można było porównać dwie sesje.\n• Wszystkie komunikaty nadal trafiają też do Player.log."
+}
