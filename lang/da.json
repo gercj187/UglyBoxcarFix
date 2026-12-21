@@ -1,0 +1,8 @@
+{
+	"gui.debug": "Fejlfinding",
+	"gui.debuglog": "Fejlfindingslogs",
+	"gui.logfile": "Egen logfil",
+	"tip.debug": "<b>Fejlfinding</b>\n• Viser fejlfindingsindstillingerne for dette mod.",
+	"tip.debuglog": "<b>Fejlfindingslogs</b>\n• Til: detaljerede meddelelser, f.eks. på hvilke vognmodeller bogierne blev flyttet og hvor meget.\n• Fra: kun vigtige meddelelser, advarsler og fejl.\n• Meddelelser skrives kun ved hændelser, aldrig hver frame.",
+	"tip.logfile": "<b>Egen logfil</b>\n• Til: alle meddelelser fra dette mod skrives også til:\n{0}\n• Ved spilstart omdøbes den forrige fil til {1}, så du kan sammenligne to sessioner.\n• Alle meddelelser står stadig også i Player.log."
+}

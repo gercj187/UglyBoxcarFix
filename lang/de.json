@@ -1,0 +1,8 @@
+{
+	"gui.debug": "Debug",
+	"gui.debuglog": "Debug-Logs",
+	"gui.logfile": "Eigene Logdatei",
+	"tip.debug": "<b>Debug</b>\n• Blendet die Debug-Optionen dieser Mod ein.",
+	"tip.debuglog": "<b>Debug-Logs</b>\n• An: ausführliche Meldungen, z. B. bei welchen Wagenmodellen die Drehgestelle um wie viel versetzt wurden.\n• Aus: nur wichtige Meldungen, Warnungen und Fehler.\n• Meldungen entstehen nur bei Ereignissen, nie in jedem Frame.",
+	"tip.logfile": "<b>Eigene Logdatei</b>\n• An: alle Meldungen dieser Mod stehen zusätzlich in:\n{0}\n• Beim Spielstart wird die alte Datei zu {1} umbenannt, so kannst du zwei Runden vergleichen.\n• Alle Meldungen stehen weiterhin auch in der Player.log."
+}

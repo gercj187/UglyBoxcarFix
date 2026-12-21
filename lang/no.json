@@ -1,0 +1,8 @@
+{
+	"gui.debug": "Feilsøking",
+	"gui.debuglog": "Feilsøkingslogger",
+	"gui.logfile": "Egen loggfil",
+	"tip.debug": "<b>Feilsøking</b>\n• Viser feilsøkingsvalgene for denne modden.",
+	"tip.debuglog": "<b>Feilsøkingslogger</b>\n• På: detaljerte meldinger, f.eks. på hvilke vognmodeller boggiene ble flyttet og hvor mye.\n• Av: bare viktige meldinger, advarsler og feil.\n• Meldinger skrives bare ved hendelser, aldri hver frame.",
+	"tip.logfile": "<b>Egen loggfil</b>\n• På: alle meldinger fra denne modden skrives også til:\n{0}\n• Ved spillstart får den forrige filen navnet {1}, så du kan sammenligne to økter.\n• Alle meldinger står fortsatt også i Player.log."
+}

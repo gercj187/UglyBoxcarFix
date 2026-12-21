@@ -1,0 +1,8 @@
+{
+	"gui.debug": "Ladenie",
+	"gui.debuglog": "Ladiace logy",
+	"gui.logfile": "Vlastný súbor logu",
+	"tip.debug": "<b>Ladenie</b>\n• Zobrazí možnosti ladenia tohto modu.",
+	"tip.debuglog": "<b>Ladiace logy</b>\n• Zap.: podrobné správy, napr. pri ktorých modeloch vozňov boli podvozky posunuté a o koľko.\n• Vyp.: len dôležité správy, varovania a chyby.\n• Správy sa zapisujú len pri udalostiach, nikdy v každom snímku.",
+	"tip.logfile": "<b>Vlastný súbor logu</b>\n• Zap.: všetky správy tohto modu sa navyše zapisujú do:\n{0}\n• Pri spustení hry sa predchádzajúci súbor premenuje na {1}, aby si mohol porovnať dve hry.\n• Všetky správy sú naďalej aj v Player.log."
+}
