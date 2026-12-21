@@ -1,8 +1,0 @@
-{
-	"gui.debug": "Felsökning",
-	"gui.debuglog": "Felsökningsloggar",
-	"gui.logfile": "Egen loggfil",
-	"tip.debug": "<b>Felsökning</b>\n• Visar felsökningsalternativen för denna mod.",
-	"tip.debuglog": "<b>Felsökningsloggar</b>\n• På: detaljerade meddelanden, t.ex. på vilka vagnmodeller boggierna flyttades och hur mycket.\n• Av: endast viktiga meddelanden, varningar och fel.\n• Meddelanden skrivs bara vid händelser, aldrig varje bildruta.",
-	"tip.logfile": "<b>Egen loggfil</b>\n• På: alla meddelanden från denna mod skrivs även till:\n{0}\n• Vid spelstart byter den föregående filen namn till {1}, så att du kan jämföra två sessioner.\n• Alla meddelanden finns fortfarande även i Player.log."
-}

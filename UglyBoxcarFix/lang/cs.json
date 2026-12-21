@@ -1,8 +1,0 @@
-{
-	"gui.debug": "Ladění",
-	"gui.debuglog": "Ladicí logy",
-	"gui.logfile": "Vlastní soubor logu",
-	"tip.debug": "<b>Ladění</b>\n• Zobrazí možnosti ladění tohoto modu.",
-	"tip.debuglog": "<b>Ladicí logy</b>\n• Zap.: podrobné zprávy, např. u kterých modelů vozů byly podvozky posunuty a o kolik.\n• Vyp.: jen důležité zprávy, varování a chyby.\n• Zprávy se zapisují jen při událostech, nikdy v každém snímku.",
-	"tip.logfile": "<b>Vlastní soubor logu</b>\n• Zap.: všechny zprávy tohoto modu se navíc zapisují do:\n{0}\n• Při spuštění hry se předchozí soubor přejmenuje na {1}, takže můžeš porovnat dvě sezení.\n• Všechny zprávy jsou nadále i v Player.log."
-}

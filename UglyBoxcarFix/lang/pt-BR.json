@@ -1,8 +1,0 @@
-{
-	"gui.debug": "Depuração",
-	"gui.debuglog": "Logs de depuração",
-	"gui.logfile": "Arquivo de log próprio",
-	"tip.debug": "<b>Depuração</b>\n• Mostra as opções de depuração deste mod.",
-	"tip.debuglog": "<b>Logs de depuração</b>\n• Ligado: mensagens detalhadas, por ex. em quais modelos de vagão os truques foram deslocados e quanto.\n• Desligado: apenas mensagens importantes, avisos e erros.\n• As mensagens só são gravadas em eventos, nunca a cada quadro.",
-	"tip.logfile": "<b>Arquivo de log próprio</b>\n• Ligado: todas as mensagens deste mod também são gravadas em:\n{0}\n• Ao iniciar o jogo, o arquivo anterior é renomeado para {1}, para você comparar duas sessões.\n• Todas as mensagens continuam aparecendo no Player.log."
-}

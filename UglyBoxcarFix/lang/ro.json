@@ -1,8 +1,0 @@
-{
-	"gui.debug": "Depanare",
-	"gui.debuglog": "Jurnale de depanare",
-	"gui.logfile": "Fișier jurnal propriu",
-	"tip.debug": "<b>Depanare</b>\n• Afișează opțiunile de depanare ale acestui mod.",
-	"tip.debuglog": "<b>Jurnale de depanare</b>\n• Pornit: mesaje detaliate, de ex. la ce modele de vagoane au fost mutate boghiurile și cu cât.\n• Oprit: doar mesaje importante, avertismente și erori.\n• Mesajele sunt scrise doar la evenimente, niciodată la fiecare cadru.",
-	"tip.logfile": "<b>Fișier jurnal propriu</b>\n• Pornit: toate mesajele acestui mod sunt scrise și în:\n{0}\n• La pornirea jocului, fișierul anterior este redenumit în {1}, ca să poți compara două sesiuni.\n• Toate mesajele apar în continuare și în Player.log."
-}

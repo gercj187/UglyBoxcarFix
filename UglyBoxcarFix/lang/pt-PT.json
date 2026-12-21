@@ -1,8 +1,0 @@
-{
-	"gui.debug": "Depuração",
-	"gui.debuglog": "Registos de depuração",
-	"gui.logfile": "Ficheiro de registo próprio",
-	"tip.debug": "<b>Depuração</b>\n• Mostra as opções de depuração deste mod.",
-	"tip.debuglog": "<b>Registos de depuração</b>\n• Ligado: mensagens detalhadas, p. ex. em que modelos de vagão os bogies foram deslocados e quanto.\n• Desligado: apenas mensagens importantes, avisos e erros.\n• As mensagens só são escritas em eventos, nunca em cada fotograma.",
-	"tip.logfile": "<b>Ficheiro de registo próprio</b>\n• Ligado: todas as mensagens deste mod são também escritas em:\n{0}\n• Ao iniciar o jogo, o ficheiro anterior é renomeado para {1}, para poderes comparar duas sessões.\n• Todas as mensagens continuam também no Player.log."
-}

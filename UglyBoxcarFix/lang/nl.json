@@ -1,8 +1,0 @@
-{
-	"gui.debug": "Debug",
-	"gui.debuglog": "Debuglogs",
-	"gui.logfile": "Eigen logbestand",
-	"tip.debug": "<b>Debug</b>\n• Toont de debugopties van deze mod.",
-	"tip.debuglog": "<b>Debuglogs</b>\n• Aan: uitgebreide meldingen, bijv. bij welke wagonmodellen de draaistellen verplaatst zijn en hoeveel.\n• Uit: alleen belangrijke meldingen, waarschuwingen en fouten.\n• Meldingen worden alleen bij gebeurtenissen geschreven, nooit elk frame.",
-	"tip.logfile": "<b>Eigen logbestand</b>\n• Aan: alle meldingen van deze mod worden ook geschreven naar:\n{0}\n• Bij het starten van het spel wordt het vorige bestand hernoemd naar {1}, zodat je twee sessies kunt vergelijken.\n• Alle meldingen staan ook nog steeds in Player.log."
-}

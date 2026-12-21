@@ -1,8 +1,0 @@
-{
-	"gui.debug": "Debug",
-	"gui.debuglog": "Debug logs",
-	"gui.logfile": "Own log file",
-	"tip.debug": "<b>Debug</b>\n• Shows the debug options of this mod.",
-	"tip.debuglog": "<b>Debug logs</b>\n• On: detailed messages, e.g. which car models got their bogies moved and by how much.\n• Off: only important messages, warnings and errors.\n• Messages are only written on events, never every frame.",
-	"tip.logfile": "<b>Own log file</b>\n• On: all messages of this mod are additionally written to:\n{0}\n• At game start the previous file is renamed to {1}, so you can compare two sessions.\n• All messages still appear in Player.log as well."
-}

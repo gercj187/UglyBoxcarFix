@@ -1,8 +1,0 @@
-{
-	"gui.debug": "Débogage",
-	"gui.debuglog": "Journaux de débogage",
-	"gui.logfile": "Fichier journal dédié",
-	"tip.debug": "<b>Débogage</b>\n• Affiche les options de débogage de ce mod.",
-	"tip.debuglog": "<b>Journaux de débogage</b>\n• Activé : messages détaillés, par ex. sur quels modèles de wagons les bogies ont été déplacés et de combien.\n• Désactivé : uniquement les messages importants, avertissements et erreurs.\n• Les messages ne sont écrits que lors d'événements, jamais à chaque image.",
-	"tip.logfile": "<b>Fichier journal dédié</b>\n• Activé : tous les messages de ce mod sont aussi écrits dans :\n{0}\n• Au démarrage du jeu, l'ancien fichier est renommé en {1} pour comparer deux sessions.\n• Tous les messages restent aussi dans Player.log."
-}
