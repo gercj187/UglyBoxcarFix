@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<!--
+		Optionale Multiplayer-Anbindung. Wird von UglyBoxcarFix.dll nur geladen, wenn die Multiplayer-Mod aktiv ist.
+		Referenziert die Hauptmod (Interface IMultiplayerBridge) und MultiplayerAPI (nur zum Kompilieren).
+		MultiplayerAPI.dll wird NICHT mitgeliefert (bringt die Multiplayer-Mod selbst mit).
+	-->
+	<PropertyGroup>
+		<AssemblyName>UglyBoxcarFix.Multiplayer</AssemblyName>
+		<RootNamespace>UglyBoxcarFix.Multiplayer</RootNamespace>
+		<TargetFramework>net48</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Reference Include="$(DvManaged)\Assembly-CSharp.dll" Private="false" />
+		<Reference Include="$(DvManaged)\UnityEngine.dll" Private="false" />
+		<Reference Include="$(DvManaged)\UnityEngine.CoreModule.dll" Private="false" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- Hauptmod: nur Verweis, wird nicht ein zweites Mal kopiert -->
+		<ProjectReference Include="..\UglyBoxcarFix\UglyBoxcarFix.csproj">
+			<Private>false</Private>
+		</ProjectReference>
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- mindestens die Version, die DVMultiplayerAPI verlangt (sonst NU1605) -->
+		<PackageReference Include="UnityModManager" Version="0.31.1" ExcludeAssets="runtime" />
+		<!-- nur zum Kompilieren; zur Laufzeit kommt die DLL von der Multiplayer-Mod -->
+		<PackageReference Include="DVMultiplayerAPI" Version="1.1.0" ExcludeAssets="runtime" PrivateAssets="all" />
+		<PackageReference Include="Nullable" Version="1.3.1" PrivateAssets="all" />
+	</ItemGroup>
+
+	<Target Name="PostBuild" AfterTargets="PostBuildEvent">
+		<Copy SourceFiles="$(TargetPath)" DestinationFolder="../build/" />
+	</Target>
+</Project>
